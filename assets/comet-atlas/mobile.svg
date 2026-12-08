@@ -490,7 +490,7 @@
   <g><title>05 Dec 2026 · 0 contributions</title><rect x="408.92" y="299" width="12" height="12" rx="2" fill="#1D293C"/></g>
   <g><title>06 Dec 2026 · 0 contributions</title><rect x="423.96" y="209" width="12" height="12" rx="2" fill="#1D293C"/></g>
   <g><title>07 Dec 2026 · 0 contributions</title><rect x="423.96" y="224" width="12" height="12" rx="2" fill="#1D293C"/></g>
-  <g><title>08 Dec 2026 · 0 contributions</title><rect x="423.96" y="239" width="12" height="12" rx="2" fill="#1D293C"/></g>
+  <g><title>08 Dec 2026 · 6 contributions</title><rect x="423.96" y="239" width="12" height="12" rx="2" fill="#238636"/><circle cx="429.96" cy="245" r="1.37" fill="#D3FAE0" opacity=".68"/></g>
   <rect class="motion" x="78.08" y="299.00" width="12" height="12" rx="2" fill="#C1F2FF" opacity="0">
     <animate attributeName="opacity" values="0;0;0.399;0;0" keyTimes="0;0.2962;0.3212;0.3662;1" dur="20s" repeatCount="indefinite"/>
   </rect>
