@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" aria-labelledby="title desc">
   <title id="title">Comet Atlas</title>
-  <desc id="desc">Public GitHub calendar from 14 Dec 2025 to 14 Dec 2026. Each day is a tile. Brighter tiles and larger centers represent more contributions.</desc>
+  <desc id="desc">Public GitHub calendar from 14 Dec 2025 to 15 Dec 2026. Each day is a tile. Brighter tiles and larger centers represent more contributions.</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2="1">
       <stop stop-color="#0B1020"/><stop offset="1" stop-color="#111B30"/>
@@ -462,7 +462,8 @@
   <g><title>11 Dec 2026 · 0 contributions</title><rect x="902.25" y="157" width="12" height="12" rx="2" fill="#1D293C"/></g>
   <g><title>12 Dec 2026 · 0 contributions</title><rect x="902.25" y="172" width="12" height="12" rx="2" fill="#1D293C"/></g>
   <g><title>13 Dec 2026 · 0 contributions</title><rect x="919.00" y="82" width="12" height="12" rx="2" fill="#1D293C"/></g>
-  <g><title>14 Dec 2026 · 2 contributions</title><rect x="919.00" y="97" width="12" height="12" rx="2" fill="#1A593D"/><circle cx="925.00" cy="103" r="0.91" fill="#D3FAE0" opacity=".68"/></g>
+  <g><title>14 Dec 2026 · 5 contributions</title><rect x="919.00" y="97" width="12" height="12" rx="2" fill="#238636"/><circle cx="925.00" cy="103" r="1.37" fill="#D3FAE0" opacity=".68"/></g>
+  <g><title>15 Dec 2026 · 0 contributions</title><rect x="919.00" y="112" width="12" height="12" rx="2" fill="#1D293C"/></g>
   <rect class="motion" x="316.00" y="157.00" width="12" height="12" rx="2" fill="#C1F2FF" opacity="0">
     <animate attributeName="opacity" values="0;0;0.091;0;0" keyTimes="0;0.3385;0.3635;0.4085;1" dur="20s" repeatCount="indefinite"/>
   </rect>
@@ -551,7 +552,7 @@
     <circle r="2.9" fill="#F4FDFF"/>
   </g>
   <g font-family="Consolas, 'Liberation Mono', monospace" font-size="12" fill="#C7D5E9">
-    <text x="25" y="307">14 Dec 2025 – 14 Dec 2026</text>
+    <text x="25" y="307">14 Dec 2025 – 15 Dec 2026</text>
     <text x="836" y="307" text-anchor="end">Less</text>
     <text x="935" y="307" text-anchor="end">More</text>
   </g>
