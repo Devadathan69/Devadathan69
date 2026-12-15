@@ -1,0 +1,24 @@
+{
+  "timeline": [
+    ["HEAD → main", "Building AI tools for everyday work."],
+    ["DEC 2026", "Linked building models to delivery plans in PASSAGE."],
+    ["NOV 2026", "Turned spoken orders into a workflow for Koottu."],
+    ["SEP 2026", "Explored offline speech screening with EarlyEcho."],
+    ["JUL 2026", "Built MozhiMuthal for bilingual speech screening."],
+    ["DEC 2025", "Worked on JobSathi’s voice-first résumé builder."],
+    ["init · 2024", "Started a B.Tech in CSE (Data Science) at MACE."]
+  ],
+  "awards": [
+    ["Hackatly 4.0", "Hardware winner · MaatriWatch"],
+    ["Inclucode 2026", "Second prize · MozhiMuthal"],
+    ["IIT Bombay i-Hack", "Finalist · JobSathi"],
+    ["NASA Space Apps", "Local lead · Kothamangalam"]
+  ],
+  "stack": [
+    ["AI & data", [["Python","python"], ["TFLite","tensorflow"], ["LangGraph","langgraph"], ["Claude","claude"]]],
+    ["Web & apps", [["TypeScript","typescript"], ["React","react"], ["Next.js","nextdotjs"], ["Node.js","nodedotjs"], ["FastAPI","fastapi"], ["Flutter","flutter"]]],
+    ["Embedded", [["ESP32","espressif"], ["Arduino","arduino"], ["C","c"]]],
+    ["Storage", [["Postgres","postgresql"], ["SQLite","sqlite"], ["Supabase","supabase"], ["Firebase","firebase"]]],
+    ["Tools", [["Git","git"], ["GitHub","github"], ["Figma","figma"]]]
+  ]
+}

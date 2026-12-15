@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="115" viewBox="0 0 1000 115" role="img" aria-labelledby="title">
+<title id="title">connect — ping dathan</title>
+<style>svg{--bg:#09070F;--surface:#100C18;--raised:#171020;--border:#332342;--off:#1B1327;--low:#391974;--mid:#7742CD;--accent:#B381FF;--bright:#C084FC;--hot:#E9D5FF;--text:#F5F3FF;--subtle:#BBB2CA;--dim:#A095B1;font-family:Consolas,'Liberation Mono','Courier New',monospace} @media(prefers-reduced-motion:reduce){.ambient{display:none}}</style>
+<defs></defs>
+<rect x=".7" y=".7" width="998.6" height="113.6" rx="12" fill="var(--bg)" stroke="var(--border)" stroke-width="1.4"/>
+<rect x="32" y="25" width="11" height="11" fill="var(--bright)"/><text x="56" y="38" font-size="22" fill="var(--text)" text-anchor="start" font-weight="700">connect</text><text x="968" y="37" font-size="18" fill="var(--dim)" text-anchor="end">ping dathan</text><path d="M32 56H968" stroke="var(--border)"/>
+<g transform="translate(0 68)"><text x="32" y="21" font-size="18" fill="var(--subtle)" text-anchor="start">Have an idea? I’d love to hear it.</text></g>
+</svg>

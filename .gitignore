@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+assets/source/
+72.jpg
+72.png
+.env
