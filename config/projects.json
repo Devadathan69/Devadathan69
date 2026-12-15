@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Koottu", "repo": "Devadathan69/Koottu", "category": "VOICE",
+    "description": "Turn spoken orders into costs and work assignments for women’s self-help groups.",
+    "stack": "Flutter · FastAPI · Supabase",
+    "demo": "https://github.com/Devadathan69/Koottu#run-the-local-demo", "action": "Local demo"
+  },
+  {
+    "name": "EarlyEcho", "repo": "ProjectEarlyEcho/EarlyEchoApp", "category": "ON DEVICE",
+    "description": "Guide speech development screening offline, with results for a specialist to review.",
+    "stack": "Flutter · Kotlin · ONNX",
+    "demo": "https://github.com/mathew1046/MozhiMuthal#demo", "action": "MozhiMuthal demo"
+  },
+  {
+    "name": "MaatriWatch", "repo": "Devadathan69/MaatriWatch", "category": "WEARABLE",
+    "description": "A maternal-care prototype linking wearable readings to clinician follow-up.",
+    "stack": "ESP32 · Flutter · Flask",
+    "demo": "https://github.com/Devadathan69/MaatriWatch#product-demo", "action": "Watch demo"
+  },
+  {
+    "name": "PASSAGE", "repo": "Devadathan69/passage", "category": "PLANNING",
+    "description": "Check whether a late delivery can still fit through a changing construction site.",
+    "stack": "Next.js · Three.js · FastAPI",
+    "demo": "https://passage.mathewjoseph.xyz/", "action": "Open app"
+  },
+  {
+    "name": "Ingane", "repo": "Devadathan69/ingane", "category": "ACCESS",
+    "description": "Show a family member which button to press on their TV remote, one step at a time.",
+    "stack": "React · TypeScript · Sarvam AI",
+    "demo": "https://ingane.vercel.app/demo/", "action": "Watch demo"
+  },
+  {
+    "name": "JobSathi", "repo": "Devadathan69/jobsathi", "category": "SPEECH",
+    "description": "Build a résumé from spoken answers in Indian languages and search for jobs.",
+    "stack": "React · FastAPI · AI4Bharat",
+    "demo": "https://github.com/mathew1046/jobsathi/commit/128146a", "action": "My frontend work"
+  }
+]

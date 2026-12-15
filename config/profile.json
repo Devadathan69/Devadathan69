@@ -1,0 +1,23 @@
+{
+  "username": "Devadathan69",
+  "name": "Devadathan M R",
+  "desktop_name": "DEVADATHAN",
+  "mobile_name": "DATHAN",
+  "tagline": "Building intelligent systems that solve real-world problems.",
+  "location": "Kerala, India",
+  "wins": 13,
+  "degree": "B.Tech in Computer Science and Engineering (Data Science)",
+  "institution": "Mar Athanasius College of Engineering, Kothamangalam",
+  "links": [
+    ["Portfolio", "https://devadathan.cv", "site"],
+    ["GitHub", "https://github.com/Devadathan69", "github"],
+    ["LinkedIn", "https://www.linkedin.com/in/devadathanmr", "linkedin"],
+    ["Email", "mailto:devadathanappu69@gmail.com", "email"],
+    ["X", "https://x.com/devadathan_69", "x"]
+  ],
+  "focus": [
+    ["BUILD", "AI tools that work offline and across languages"],
+    ["TEST", "Wearable sensors and on-device inference"],
+    ["LEARN", "How to take a prototype into a community"]
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="52" viewBox="0 0 132 52" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<style>svg{--bg:#FFFFFF;--surface:#F8F5FF;--raised:#F3EDFF;--border:#DFD1F2;--off:#EDE9F5;--low:#D1B8F7;--mid:#A376E4;--accent:#7131C7;--bright:#7C3AED;--hot:#4F199E;--text:#1E1B2E;--subtle:#554F67;--dim:#6B6478;font-family:Consolas,'Liberation Mono','Courier New',monospace} @media(prefers-reduced-motion:reduce){.ambient{display:none}}</style>
+<defs></defs>
+
+<rect x=".7" y="3.7" width="130.6" height="44.6" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="1.4"/><g transform="translate(0 3)"><path d="M13 16h19v14H13zM13 16l9.5 8 9.5-8" fill="none" stroke="var(--bright)" stroke-width="1.8"/><text x="42" y="29" font-size="16" fill="var(--text)" text-anchor="start" font-weight="700">Email</text></g>
+</svg>

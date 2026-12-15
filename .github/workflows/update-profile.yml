@@ -1,0 +1,60 @@
+name: Violet Terminal
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "27 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: violet-terminal-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Validate committed artwork and calculations
+        run: |
+          python3 -B -m unittest discover -s tests
+          python3 -B scripts/generate.py --check
+      - name: Check GitHub API access and render in memory
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/generate.py --probe
+
+  refresh:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Refresh and validate the complete public snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B scripts/generate.py --refresh
+          python3 -B scripts/generate.py --check
+      - name: Publish material changes
+        run: |
+          git add -- README.md assets/dark assets/light data/public-stats.json
+          if git diff --cached --quiet; then
+            echo "No change in the public snapshot."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Violet Terminal public activity'
+          git push origin "HEAD:${GITHUB_REF}"

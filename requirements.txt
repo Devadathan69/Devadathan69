@@ -1,0 +1,2 @@
+# Only for resampling the original private image. The daily build uses stdlib.
+Pillow==12.3.0
