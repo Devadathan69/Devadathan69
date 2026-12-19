@@ -97,7 +97,7 @@ I’m interested in research, entrepreneurship and product engineering across em
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/stats-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/stats-mobile.svg">
-  <img src="assets/dark/stats.svg" width="1000" alt="GitHub activity · 19 Dec 2025 – 18 Dec 2026 UTC. 360 commits · 42 pull requests · 0 issues · 55 public repositories at refresh.">
+  <img src="assets/dark/stats.svg" width="1000" alt="GitHub activity · 20 Dec 2025 – 19 Dec 2026 UTC. 361 commits · 42 pull requests · 0 issues · 55 public repositories at refresh.">
 </picture>
 </p>
 
@@ -110,7 +110,7 @@ I’m interested in research, entrepreneurship and product engineering across em
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/languages-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/languages.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/languages-mobile.svg">
-  <img src="assets/dark/languages.svg" width="1000" alt="Language share by public source bytes. Python 34.0% · TypeScript 21.6% · JavaScript 16.0% · Dart 7.3% · HTML 6.2% · Other 14.9%">
+  <img src="assets/dark/languages.svg" width="1000" alt="Language share by public source bytes. Python 32.9% · TypeScript 20.9% · JavaScript 15.5% · Kotlin 8.0% · Dart 7.1% · Other 15.6%">
 </picture>
 </p>
 
@@ -123,20 +123,20 @@ I’m interested in research, entrepreneurship and product engineering across em
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/activity-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/activity-mobile.svg">
-  <img src="assets/dark/activity.svg" width="1000" alt="Daily public contributions · 19 Dec 2025 – 18 Dec 2026 UTC. 444 contributions · 5-day current streak · 9-day longest streak.">
+  <img src="assets/dark/activity.svg" width="1000" alt="Daily public contributions · 20 Dec 2025 – 19 Dec 2026 UTC. 445 contributions · 6-day current streak · 9-day longest streak.">
 </picture>
 </p>
 
 <details>
 <summary>Activity as text and how it’s counted</summary>
 
-**19 Dec 2025 – 18 Dec 2026 UTC**
+**20 Dec 2025 – 19 Dec 2026 UTC**
 
-444 contributions · 5-day current streak · 9-day longest streak
+445 contributions · 6-day current streak · 9-day longest streak
 
-360 commits · 42 pull requests · 0 issues · 55 public repositories at refresh
+361 commits · 42 pull requests · 0 issues · 55 public repositories at refresh
 
-Python 34.0% · TypeScript 21.6% · JavaScript 16.0% · Dart 7.3% · HTML 6.2% · Other 14.9%
+Python 32.9% · TypeScript 20.9% · JavaScript 15.5% · Kotlin 8.0% · Dart 7.1% · Other 15.6%
 
 [Public calendar](https://github.com/Devadathan69?tab=overview#js-contribution-activity-description) · [Daily data](data/public-stats.json) · [Calculation details](DESIGN.md#github-data)
 
@@ -242,6 +242,6 @@ I built the [3D planning workspace and access checks](https://github.com/Devadat
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/closing-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/closing.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/closing-mobile.svg">
-  <img src="assets/dark/closing.svg" width="1000" alt="Always building. Always learning. Updated 2026-12-18T22:13:38Z">
+  <img src="assets/dark/closing.svg" width="1000" alt="Always building. Always learning. Updated 2026-12-19T21:31:21Z">
 </picture>
 </p>
