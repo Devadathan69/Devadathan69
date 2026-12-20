@@ -4,11 +4,6 @@
   "current_streak": 6,
   "days": [
     [
-      "2025-12-20",
-      0,
-      0
-    ],
-    [
       "2025-12-21",
       0,
       0
@@ -1827,29 +1822,34 @@
       "2026-12-19",
       1,
       1
+    ],
+    [
+      "2026-12-20",
+      0,
+      0
     ]
   ],
   "issues": 0,
   "languages": [
     [
       "Python",
-      32.9
+      32.8
     ],
     [
       "TypeScript",
-      20.9
+      20.8
     ],
     [
       "JavaScript",
-      15.5
+      15.4
     ],
     [
       "Kotlin",
-      8.0
+      8.4
     ],
     [
       "Dart",
-      7.1
+      7.0
     ],
     [
       "Other",
@@ -1858,7 +1858,7 @@
   ],
   "longest_streak": 9,
   "pull_requests": 42,
-  "refreshed_at": "2026-12-19T21:31:21Z",
+  "refreshed_at": "2026-12-20T21:47:52Z",
   "repositories": 55,
   "stars": 0,
   "user": "Devadathan69"
