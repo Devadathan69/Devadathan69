@@ -97,7 +97,7 @@ I’m interested in research, entrepreneurship and product engineering across em
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/stats-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/stats.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/stats-mobile.svg">
-  <img src="assets/dark/stats.svg" width="1000" alt="GitHub activity · 25 Dec 2025 – 24 Dec 2026 UTC. 358 commits · 42 pull requests · 0 issues · 55 public repositories at refresh.">
+  <img src="assets/dark/stats.svg" width="1000" alt="GitHub activity · 26 Dec 2025 – 25 Dec 2026 UTC. 358 commits · 42 pull requests · 0 issues · 55 public repositories at refresh.">
 </picture>
 </p>
 
@@ -123,14 +123,14 @@ I’m interested in research, entrepreneurship and product engineering across em
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/activity-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/activity-mobile.svg">
-  <img src="assets/dark/activity.svg" width="1000" alt="Daily public contributions · 25 Dec 2025 – 24 Dec 2026 UTC. 441 contributions · 0-day current streak · 9-day longest streak.">
+  <img src="assets/dark/activity.svg" width="1000" alt="Daily public contributions · 26 Dec 2025 – 25 Dec 2026 UTC. 441 contributions · 0-day current streak · 9-day longest streak.">
 </picture>
 </p>
 
 <details>
 <summary>Activity as text and how it’s counted</summary>
 
-**25 Dec 2025 – 24 Dec 2026 UTC**
+**26 Dec 2025 – 25 Dec 2026 UTC**
 
 441 contributions · 0-day current streak · 9-day longest streak
 
@@ -242,6 +242,6 @@ I built the [3D planning workspace and access checks](https://github.com/Devadat
   <source media="(prefers-color-scheme: light) and (max-width: 740px)" srcset="assets/light/closing-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/light/closing.svg">
   <source media="(max-width: 740px)" srcset="assets/dark/closing-mobile.svg">
-  <img src="assets/dark/closing.svg" width="1000" alt="Always building. Always learning. Updated 2026-12-24T23:06:42Z">
+  <img src="assets/dark/closing.svg" width="1000" alt="Always building. Always learning. Updated 2026-12-25T23:04:46Z">
 </picture>
 </p>
